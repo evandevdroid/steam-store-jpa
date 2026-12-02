@@ -1,0 +1,299 @@
+Base vacía: se cargaron los datos de prueba.
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción:   1 | Neón Furia             | Acción     | $  29.99 | stock 120 | 2024-03-15
+  2 | Escuadrón Cobalto      | Acción     | $  19.99 | stock 200 | 2023-07-02
+  3 | Salto al Vacío         | Acción     | $   9.99 | stock 300 | 2022-11-20
+  4 | Crónicas de Umbra      | RPG        | $  49.99 | stock  80 | 2025-01-10
+  5 | La Forja del Alba      | RPG        | $  34.50 | stock  95 | 2024-09-05
+  6 | Runas Perdidas         | RPG        | $  14.99 | stock 150 | 2021-05-18
+  7 | Imperios de Arena      | Estrategia | $  39.99 | stock  60 | 2023-02-28
+  8 | Frontera Orbital       | Estrategia | $  24.99 | stock 110 | 2024-06-12
+  9 | Reino de Fichas        | Estrategia | $   7.99 | stock 250 | 2022-08-30
+ 10 | Gol Andino             | Deportes   | $  44.99 | stock 130 | 2025-08-22
+ 11 | Pedal Extremo          | Deportes   | $  17.50 | stock  90 | 2023-10-14
+ 12 | Canasta Urbana         | Deportes   | $  12.99 | stock 140 | 2022-04-09
+ 13 | El Faro Mudo           | Terror     | $  21.99 | stock  75 | 2024-10-31
+ 14 | Pasillo 13             | Terror     | $  15.99 | stock 100 | 2023-06-13
+ 15 | Susurros del Pantano   | Terror     | $  27.00 | stock  65 | 2025-04-04
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Título: Descripción: Precio (ej. 19.99): Stock de licencias: Fecha de lanzamiento (AAAA-MM-DD): Géneros: [1] Acción [2] RPG [3] Estrategia [4] Deportes [5] Terror
+Id del género: Creado con id 16
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Id del videojuego:  16 | Juego Prueba           | RPG        | $  11.50 | stock  10 | 2026-01-15
+   Descripción: Demo de CRUD
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Id del videojuego:  16 | Juego Prueba           | RPG        | $  11.50 | stock  10 | 2026-01-15
+Deja en blanco (Enter) lo que no quieras cambiar.
+Nuevo título: Nueva descripción: Nuevo precio: Nuevo stock: Nueva fecha (AAAA-MM-DD): Géneros: [1] Acción [2] RPG [3] Estrategia [4] Deportes [5] Terror
+Nuevo id de género: Actualizado.
+ 16 | Juego Prueba Editado   | RPG        | $  13.75 | stock  10 | 2026-01-15
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Id del videojuego:  16 | Juego Prueba Editado   | RPG        | $  13.75 | stock  10 | 2026-01-15
+   Descripción: Demo de CRUD
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Id del videojuego:  16 | Juego Prueba Editado   | RPG        | $  13.75 | stock  10 | 2026-01-15
+¿Seguro que quieres eliminarlo? (s/n): Eliminado.
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Id del videojuego: Error: No existe un videojuego con id 16.
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Id del videojuego:   1 | Neón Furia             | Acción     | $  29.99 | stock 120 | 2024-03-15
+¿Seguro que quieres eliminarlo? (s/n): Error: No se puede eliminar: el juego aparece en 2 detalle(s) de pedido.
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción:   1. Ana Torres
+  2. Bruno Salas
+  3. Carla Mena
+  4. Diego Paz
+  5. Elena Ríos
+  6. Fabián Cruz
+  7. Gabriela Luna
+  8. Hugo Vera
+Id del cliente: 
+--- CONSULTA 1: pedidos del cliente ---
+Cliente: Ana Torres
+Pedido #1 | 2025-09-02 | PAGADO | TARJETA $79.98
+    1 x Neón Furia             $29.99 c/u = $29.99
+    1 x Crónicas de Umbra      $49.99 c/u = $49.99
+    Total del pedido: $79.98
+Pedido #4 | 2025-10-04 | PAGADO | TRANSFERENCIA $63.96
+    1 x Imperios de Arena      $39.99 c/u = $39.99
+    3 x Reino de Fichas        $7.99 c/u = $23.97
+    Total del pedido: $63.96
+Pedido #10 | 2025-11-28 | PAGADO | BILLETERA_DIGITAL $29.98
+    1 x El Faro Mudo           $21.99 c/u = $21.99
+    1 x Reino de Fichas        $7.99 c/u = $7.99
+    Total del pedido: $29.98
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: 
+--- CONSULTA 2: total vendido por género (pedidos pagados) ---
+RPG          $164.46
+Deportes     $152.47
+Acción       $139.93
+Terror       $118.95
+Estrategia   $96.94
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: ¿Cuántos juegos mostrar?: 
+--- CONSULTA 3: videojuegos más vendidos (pedidos pagados) ---
+ 1. Reino de Fichas        4 unidades
+ 2. Gol Andino             3 unidades
+ 3. Neón Furia             3 unidades
+ 4. Pasillo 13             3 unidades
+ 5. Salto al Vacío         3 unidades
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Deja en blanco los filtros que no quieras usar.
+Géneros: [1] Acción [2] RPG [3] Estrategia [4] Deportes [5] Terror
+Id del género: Precio mínimo: Precio máximo: Página (desde 1): Tamaño de página: 
+--- CONSULTA 4: filtro, orden por precio y paginación ---
+Página 1 de 3 | resultados totales: 11
+ 12 | Canasta Urbana         | Deportes   | $  12.99 | stock 140 | 2022-04-09
+  6 | Runas Perdidas         | RPG        | $  14.99 | stock 150 | 2021-05-18
+ 14 | Pasillo 13             | Terror     | $  15.99 | stock 100 | 2023-06-13
+ 11 | Pedal Extremo          | Deportes   | $  17.50 | stock  90 | 2023-10-14
+  2 | Escuadrón Cobalto      | Acción     | $  19.99 | stock 200 | 2023-07-02
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Deja en blanco los filtros que no quieras usar.
+Géneros: [1] Acción [2] RPG [3] Estrategia [4] Deportes [5] Terror
+Id del género: Precio mínimo: Precio máximo: Página (desde 1): Tamaño de página: 
+--- CONSULTA 4: filtro, orden por precio y paginación ---
+Página 2 de 3 | resultados totales: 11
+ 13 | El Faro Mudo           | Terror     | $  21.99 | stock  75 | 2024-10-31
+  8 | Frontera Orbital       | Estrategia | $  24.99 | stock 110 | 2024-06-12
+ 15 | Susurros del Pantano   | Terror     | $  27.00 | stock  65 | 2025-04-04
+  1 | Neón Furia             | Acción     | $  29.99 | stock 120 | 2024-03-15
+  5 | La Forja del Alba      | RPG        | $  34.50 | stock  95 | 2024-09-05
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Deja en blanco los filtros que no quieras usar.
+Géneros: [1] Acción [2] RPG [3] Estrategia [4] Deportes [5] Terror
+Id del género: Precio mínimo: Precio máximo: Página (desde 1): Tamaño de página: 
+--- CONSULTA 4: filtro, orden por precio y paginación ---
+Página 1 de 2 | resultados totales: 3
+  6 | Runas Perdidas         | RPG        | $  14.99 | stock 150 | 2021-05-18
+  5 | La Forja del Alba      | RPG        | $  34.50 | stock  95 | 2024-09-05
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Deja en blanco los filtros que no quieras usar.
+Géneros: [1] Acción [2] RPG [3] Estrategia [4] Deportes [5] Terror
+Id del género: Precio mínimo: Precio máximo: Página (desde 1): Tamaño de página: 
+--- CONSULTA 4: filtro, orden por precio y paginación ---
+Página 1 de 3 | resultados totales: 15
+  9 | Reino de Fichas        | Estrategia | $   7.99 | stock 250 | 2022-08-30
+  3 | Salto al Vacío         | Acción     | $   9.99 | stock 300 | 2022-11-20
+ 12 | Canasta Urbana         | Deportes   | $  12.99 | stock 140 | 2022-04-09
+  6 | Runas Perdidas         | RPG        | $  14.99 | stock 150 | 2021-05-18
+ 14 | Pasillo 13             | Terror     | $  15.99 | stock 100 | 2023-06-13
+
+===== TIENDA DE VIDEOJUEGOS =====
+1. Crear videojuego
+2. Buscar videojuego por id
+3. Listar videojuegos
+4. Actualizar videojuego
+5. Eliminar videojuego
+6. Consulta 1: pedidos de un cliente
+7. Consulta 2: total vendido por género
+8. Consulta 3: videojuegos más vendidos
+9. Consulta 4: filtrar videojuegos (paginado)
+0. Salir
+Opción: Hasta luego.
