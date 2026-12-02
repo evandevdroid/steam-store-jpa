@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Configuracion de JPA: que clases son entidades y como conectarse a la base -->
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+    <persistence-unit name="steamPU" transaction-type="RESOURCE_LOCAL">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <class>steam.modelo.Cliente</class>
+        <class>steam.modelo.Genero</class>
+        <class>steam.modelo.Videojuego</class>
+        <class>steam.modelo.Pedido</class>
+        <class>steam.modelo.DetallePedido</class>
+        <class>steam.modelo.Pago</class>
+
+        <properties>
+            <!-- H2 en archivo: los datos quedan guardados en la carpeta data/ -->
+            <property name="jakarta.persistence.jdbc.driver" value="org.h2.Driver"/>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:h2:./data/steamdb"/>
+            <property name="jakarta.persistence.jdbc.user" value="sa"/>
+            <property name="jakarta.persistence.jdbc.password" value=""/>
+
+            <!-- update: crea o actualiza las tablas sin borrar los datos (solo para la demo) -->
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <!-- Cambiar a true para ver el SQL que genera Hibernate -->
+            <property name="hibernate.show_sql" value="false"/>
+            <property name="hibernate.format_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>
