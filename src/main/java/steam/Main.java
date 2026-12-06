@@ -1,11 +1,13 @@
 package steam;
 
 import steam.datos.CargadorDatos;
+import steam.modelo.Cliente;
 import steam.modelo.DetallePedido;
 import steam.modelo.Genero;
 import steam.modelo.Pedido;
 import steam.modelo.Videojuego;
 import steam.repositorio.CatalogoRepositorio;
+import steam.repositorio.ClienteRepositorio;
 import steam.repositorio.ConsultasJPQL;
 import steam.repositorio.JuegoVendido;
 import steam.repositorio.PaginaVideojuegos;
@@ -30,6 +32,7 @@ public class Main {
 
     private static final Scanner TECLADO = new Scanner(System.in, Charset.defaultCharset());
     private static final VideojuegoRepositorio JUEGOS = new VideojuegoRepositorio();
+    private static final ClienteRepositorio CLIENTES = new ClienteRepositorio();
     private static final CatalogoRepositorio CATALOGO = new CatalogoRepositorio();
     private static final ConsultasJPQL CONSULTAS = new ConsultasJPQL();
 
@@ -60,6 +63,11 @@ public class Main {
                     7. Consulta 2: total vendido por género
                     8. Consulta 3: videojuegos más vendidos
                     9. Consulta 4: filtrar videojuegos (paginado)
+                    10. Crear cliente
+                    11. Buscar cliente por id
+                    12. Listar clientes
+                    13. Actualizar cliente
+                    14. Eliminar cliente
                     0. Salir""");
             String opcion = texto("Opción: ");
             try {
@@ -73,6 +81,11 @@ public class Main {
                     case "7" -> consultaGeneros();
                     case "8" -> consultaMasVendidos();
                     case "9" -> consultaFiltro();
+                    case "10" -> crearCliente();
+                    case "11" -> mostrar(pedirCliente());
+                    case "12" -> CLIENTES.listar().forEach(Main::mostrar);
+                    case "13" -> actualizarCliente();
+                    case "14" -> eliminarCliente();
                     case "0" -> {
                         System.out.println("Hasta luego.");
                         return;
@@ -138,6 +151,43 @@ public class Main {
         }
     }
 
+    // ---------- CRUD DE CLIENTES ----------
+
+    private static void crearCliente() {
+        String nombre = validarTexto(texto("Nombre: "), 100);
+        String email = validarEmail(texto("Email: "));
+        String pais = validarTexto(texto("País: "), 60);
+        LocalDate fecha = leerOpcional("Fecha de registro (AAAA-MM-DD, Enter = hoy): ", LocalDate::parse);
+        Cliente nuevo = CLIENTES.crear(new Cliente(nombre, email, pais, fecha == null ? LocalDate.now() : fecha));
+        System.out.println("Cliente creado con id " + nuevo.getId());
+    }
+
+    private static void actualizarCliente() {
+        Cliente c = pedirCliente();
+        mostrar(c);
+        System.out.println("Deja en blanco (Enter) lo que no quieras cambiar.");
+        String nombre = texto("Nuevo nombre: ");
+        if (!nombre.isEmpty()) c.setNombre(validarTexto(nombre, 100));
+        String email = texto("Nuevo email: ");
+        if (!email.isEmpty()) c.setEmail(validarEmail(email));
+        String pais = texto("Nuevo país: ");
+        if (!pais.isEmpty()) c.setPais(validarTexto(pais, 60));
+        CLIENTES.actualizar(c);
+        System.out.println("Cliente actualizado.");
+        mostrar(c);
+    }
+
+    private static void eliminarCliente() {
+        Cliente c = pedirCliente();
+        mostrar(c);
+        if (texto("¿Seguro que quieres eliminarlo? (s/n): ").equalsIgnoreCase("s")) {
+            CLIENTES.eliminar(c.getId());
+            System.out.println("Cliente eliminado.");
+        } else {
+            System.out.println("Cancelado.");
+        }
+    }
+
     // ---------- CONSULTAS ----------
 
     private static void consultaPedidos() {
@@ -198,6 +248,25 @@ public class Main {
     private static void mostrar(Videojuego v) {
         System.out.printf("%3d | %-22s | %-10s | $%7s | stock %3d | %s%n", v.getId(), v.getTitulo(),
                 v.getGenero().getNombre(), v.getPrecio(), v.getStockLicencias(), v.getFechaLanzamiento());
+    }
+
+    private static void mostrar(Cliente c) {
+        System.out.printf("%3d | %-20s | %-28s | %-10s | %s%n", c.getId(), c.getNombre(), c.getEmail(),
+                c.getPais(), c.getFechaRegistro());
+    }
+
+    private static Cliente pedirCliente() {
+        Long id = leer("Id del cliente: ", Long::valueOf);
+        return CLIENTES.buscarPorId(id)
+                .orElseThrow(() -> new IllegalArgumentException("No existe un cliente con id " + id + "."));
+    }
+
+    private static String validarEmail(String s) {
+        validarTexto(s, 150);
+        if (!s.matches("[^@\\s]+@[^@\\s]+\\.[^@\\s]+")) {
+            throw new IllegalArgumentException("Email no válido.");
+        }
+        return s;
     }
 
     private static Videojuego pedirVideojuego() {
