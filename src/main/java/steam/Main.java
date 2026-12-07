@@ -13,6 +13,7 @@ import steam.repositorio.JuegoVendido;
 import steam.repositorio.PaginaVideojuegos;
 import steam.repositorio.VentaGenero;
 import steam.repositorio.VideojuegoRepositorio;
+import steam.util.Bienvenida;
 import steam.util.Consola;
 import steam.util.JPAUtil;
 
@@ -39,6 +40,7 @@ public class Main {
 
     public static void main(String[] args) {
         try {
+            Bienvenida.mostrar(); // título y animación (solo en terminal)
             if (CargadorDatos.cargarSiEstaVacia()) {
                 System.out.println("Base vacía: se cargaron los datos de prueba.");
             }

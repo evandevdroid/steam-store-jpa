@@ -15,9 +15,15 @@ public final class Consola {
     private static final String ROJO = "\u001B[31m";
     private static final String AMARILLO = "\u001B[33m";
     private static final String NORMAL = "\u001B[0m";
+    private static final String CIAN = "\u001B[36m";
 
     private Consola() {
     }
+
+    // true si la consola admite colores y animación
+    public static boolean activo() { return ACTIVO; }
+
+    public static String cian() { return ACTIVO ? CIAN : ""; }
 
     // Lo que se imprima después de esto sale en verde (la respuesta de una opción)
     public static String verde() { return ACTIVO ? VERDE : ""; }
