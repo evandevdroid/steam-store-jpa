@@ -13,6 +13,7 @@ import steam.repositorio.JuegoVendido;
 import steam.repositorio.PaginaVideojuegos;
 import steam.repositorio.VentaGenero;
 import steam.repositorio.VideojuegoRepositorio;
+import steam.util.Consola;
 import steam.util.JPAUtil;
 
 import java.math.BigDecimal;
@@ -70,6 +71,8 @@ public class Main {
                     14. Eliminar cliente
                     0. Salir""");
             String opcion = texto("Opción: ");
+            enRespuesta = true; // desde aquí la respuesta sale en verde
+            System.out.print(Consola.verde());
             try {
                 switch (opcion) {
                     case "1" -> crear();
@@ -90,12 +93,15 @@ public class Main {
                         System.out.println("Hasta luego.");
                         return;
                     }
-                    default -> System.out.println("Opción no válida.");
+                    default -> System.out.println(Consola.aviso("Opción no válida."));
                 }
             } catch (IllegalArgumentException | IllegalStateException e) {
-                System.out.println("Error: " + e.getMessage());
+                System.out.println(Consola.error("Error: " + e.getMessage()));
             } catch (jakarta.persistence.PersistenceException e) {
-                System.out.println("Error de base de datos: " + e.getMessage());
+                System.out.println(Consola.error("Error de base de datos: " + e.getMessage()));
+            } finally {
+                enRespuesta = false;
+                System.out.print(Consola.normal());
             }
         }
     }
@@ -147,7 +153,7 @@ public class Main {
             JUEGOS.eliminar(v.getId());
             System.out.println("Eliminado.");
         } else {
-            System.out.println("Cancelado.");
+            System.out.println(Consola.aviso("Cancelado."));
         }
     }
 
@@ -184,7 +190,7 @@ public class Main {
             CLIENTES.eliminar(c.getId());
             System.out.println("Cliente eliminado.");
         } else {
-            System.out.println("Cancelado.");
+            System.out.println(Consola.aviso("Cancelado."));
         }
     }
 
@@ -195,7 +201,7 @@ public class Main {
         List<Pedido> pedidos = CONSULTAS.pedidosDeCliente(leer("Id del cliente: ", Long::valueOf));
         System.out.println("\n--- CONSULTA 1: pedidos del cliente ---");
         if (pedidos.isEmpty()) {
-            System.out.println("Sin pedidos (o el cliente no existe).");
+            System.out.println(Consola.aviso("Sin pedidos (o el cliente no existe)."));
             return;
         }
         System.out.println("Cliente: " + pedidos.get(0).getCliente().getNombre());
@@ -239,7 +245,7 @@ public class Main {
         System.out.println("\n--- CONSULTA 4: filtro, orden por precio y paginación ---");
         System.out.println("Página " + r.pagina() + " de " + r.totalPaginas()
                 + " | resultados totales: " + r.totalResultados());
-        if (r.juegos().isEmpty()) System.out.println("No hay juegos en esta página.");
+        if (r.juegos().isEmpty()) System.out.println(Consola.aviso("No hay juegos en esta página."));
         r.juegos().forEach(Main::mostrar);
     }
 
@@ -288,9 +294,15 @@ public class Main {
                 .orElseThrow(() -> new IllegalArgumentException("Género no válido."));
     }
 
+    // true mientras se ejecuta una opción: su respuesta se pinta de verde
+    private static boolean enRespuesta = false;
+
+    // Las preguntas salen en color normal y, al responder, se vuelve al verde si toca
     private static String texto(String mensaje) {
-        System.out.print(mensaje);
-        return TECLADO.nextLine().trim();
+        System.out.print(Consola.normal() + mensaje);
+        String linea = TECLADO.nextLine().trim();
+        if (enRespuesta) System.out.print(Consola.verde());
+        return linea;
     }
 
     private static <T> T leer(String mensaje, Function<String, T> convertir) {
